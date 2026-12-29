@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>庭園テラス</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <canvas id="view" aria-label="洋館と庭園の3D空間"></canvas>
+  <div id="fade"></div>
+
+  <div id="bubble" role="status" hidden><span id="who"></span><p id="line"></p></div>
+
+  <nav id="panel" aria-label="観賞の操作">
+    <div class="pop" id="pop-view" role="group" aria-label="場所" hidden>
+      <div class="row"><span>お庭</span><div><button data-view="lobby">全景</button><button data-view="mansion">屋敷</button><button data-view="court">中庭</button><button data-view="river">川辺</button><button data-view="park">公園</button><button data-view="greenhouse">温室</button></div></div>
+      <div class="row"><span>館内</span><div><button data-view="hall">館内</button><button data-view="upper">2階</button><button data-view="library">書斎</button><button data-view="bedroom">寝室</button><button data-view="balcony">バルコニー</button></div></div>
+      <div class="row"><span>街</span><div><button data-view="town">街</button><button data-view="market">市場</button><button data-view="street">店の通り</button></div></div>
+    </div>
+    <div class="pop" id="pop-air" role="group" aria-label="時間・天気・季節" hidden>
+      <div class="row"><span>時間</span><div><button data-time="morning">朝</button><button data-time="day">昼</button><button data-time="evening">夕</button><button data-time="night">夜</button></div></div>
+      <div class="row"><span>天気</span><div><button data-weather="clear">晴れ</button><button data-weather="petal">花びら</button><button data-weather="rain">雨</button><button data-weather="snow">雪</button></div></div>
+      <div class="row"><span>季節</span><div><button data-season="summer">初夏</button><button data-season="autumn">秋</button><button data-season="winter">冬</button></div></div>
+    </div>
+    <div class="pop" id="pop-set" role="group" aria-label="設定" hidden>
+      <div class="row"><span>見回す</span><div><button data-sens="slow">ゆっくり</button><button data-sens="normal">標準</button><button data-sens="quick">はやい</button></div></div>
+      <div class="row"><span>読み込み</span><div><button data-load="normal">標準</button><button data-load="fast">はやい</button></div></div>
+      <p>「はやい」は、重い計算を手分けして待ち時間を短くします。見た目は変わりません。</p>
+      <p id="took"></p>
+      <p id="again" hidden>次に開いたときから変わります。<button>いま読み直す</button></p>
+    </div>
+    <div id="bar-main">
+      <button data-pop="view" aria-expanded="false" aria-controls="pop-view">場所</button><button data-pop="air" aria-expanded="false" aria-controls="pop-air">空と季節</button><button id="tour" aria-pressed="false">巡回</button><button id="walk" aria-pressed="false" title="WASDキーでも始められます">歩く</button><button id="free" aria-pressed="false" title="Fキーでも切り替えられます">自由視点</button><button id="snap" title="Pキーでも撮れます">撮る</button><button data-pop="set" aria-expanded="false" aria-controls="pop-set">設定</button><button id="hide" title="Hキーでも切り替えられます">隠す</button>
+    </div>
+  </nav>
+  <div id="hud"><i id="dot"></i><p id="place" role="status"></p><button id="act" hidden><kbd>E</kbd><span></span></button>
+    <p id="keys"><span class="look"><kbd>クリック</kbd>見回す</span><span><kbd>W A S D</kbd>歩く</span><span><kbd>Shift</kbd>走る</span><span><kbd>Space</kbd>跳ぶ</span><span><kbd>C</kbd>しゃがむ</span><span><kbd>右クリック</kbd>寄って見る</span><span><kbd>P</kbd>撮る</span><span class="esc"><kbd>Esc</kbd>マウスを戻す</span>
+      <span class="gp"><kbd>左</kbd>歩く</span><span class="gp"><kbd>右</kbd>見回す</span><span class="gp"><kbd>L1</kbd>走る</span><span class="gp"><kbd data-x="A" data-ps="×">A</kbd>跳ぶ</span><span class="gp"><kbd data-x="B" data-ps="○">B</kbd>しゃがむ</span><span class="gp"><kbd>L2</kbd>寄って見る</span></p></div>
+  <div id="pad" aria-hidden="true"><i></i></div>
+  <button id="show">操作を表示</button>
+
+  <div id="load"><p>お庭を整えています</p><div class="track"><i id="bar"></i></div></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
