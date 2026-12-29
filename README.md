@@ -81,6 +81,18 @@ sh app/build.sh
 - C++を直したとき: [Emscripten](https://emscripten.org/) を `.tools/emsdk` に入れて `sh cpp/build.sh`。
 - 石や瓦の絵を作り直すとき: `cd tools/matsynth && cargo run --release`。
 
-## 使っている物
+## ライセンス
 
-[three.js](https://threejs.org/)、[Vite](https://vite.dev/)、[Emscripten](https://emscripten.org/)、[Matsynth](https://github.com/xirtus/Matsynth)、[wry](https://github.com/tauri-apps/wry) と [tao](https://github.com/tauri-apps/tao)
+ここにあるプログラムと絵は、[MITライセンス](LICENSE)です。だれでも無料で、使う・直す・配る・商品に入れることができます。写しを配るときは、`LICENSE` の文を一緒に入れてください。動作の保証はありません。
+
+ここに入っていない物(模型、個室の中身、住人)は、このライセンスの対象ではありません。
+
+使っている部品には、それぞれのライセンスがあります。
+
+| 部品 | ライセンス |
+|---|---|
+| [three.js](https://threejs.org/)、[Vite](https://vite.dev/) | MIT |
+| [Emscripten](https://emscripten.org/)(`src/wasm/estate.mjs` に、動かすための部分が入っている) | MIT または NCSA |
+| [wry](https://github.com/tauri-apps/wry)(Windowsのアプリ) | Apache-2.0 または MIT |
+| [tao](https://github.com/tauri-apps/tao)(Windowsのアプリ) | Apache-2.0 |
+| [Matsynth](https://github.com/xirtus/Matsynth)(石・瓦・床の絵を作る道具。ここには入っておらず、作るときに取り寄せる) | MPL-2.0 |
