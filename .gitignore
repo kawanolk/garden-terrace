@@ -1,0 +1,13 @@
+# 入れ直せる部品と、組み立てた物
+node_modules
+dist
+release
+
+# 道具と、組み立ての途中の物
+.tools
+
+# 模型は入れない
+public/models
+*.glb
+*.gltf
+*.blend

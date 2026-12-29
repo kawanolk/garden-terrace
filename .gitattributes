@@ -1,0 +1,4 @@
+# 改行は、どのPCでもLFにそろえる
+* text=auto eol=lf
+*.jpg binary
+*.ico binary
