@@ -29,7 +29,7 @@ three.js と C++(WebAssembly)で作っています。
 
 ## 動かす
 
-[Node.js](https://nodejs.org/) 22以上が要ります。
+[Node.js](https://nodejs.org/) 22.12以上が要ります。
 
 ```sh
 npm ci
