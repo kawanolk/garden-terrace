@@ -11,7 +11,7 @@ three.js と C++(WebAssembly)で作っています。
 |---|---|
 | ![玄関ホール](docs/hall.jpg) 玄関ホール | ![店の通り](docs/street.jpg) 店の通り |
 | ![夕方の池](docs/evening.jpg) 夕方の池と裏の棟 | ![夜の屋敷](docs/night.jpg) 夜 |
-| ![雪の日](docs/winter.jpg) 雪の日 | |
+| ![雪の日](docs/winter.jpg) 雪の日 | ![温室](docs/greenhouse.jpg) 温室 |
 
 ## できること
 
